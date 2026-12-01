@@ -160,6 +160,7 @@ const CONFIG = {
   salon: "Salón “En lo de Moni. La terminal.”",
   direccion: "Terminal de ómnibus, José Ignacio Peralta, Maipú - Villa de Soto, Córdoba",
   mapaBusqueda: "Terminal de Ómnibus de Villa de Soto, Córdoba",
+  mapaEmbed: <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3425.0820625357924!2d-64.98646939999999!3d-30.8563774!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x942dc99cfc34b5af%3A0xf3f5ab8d5b5fa0b4!2sTerminal%20de%20%C3%93mnibus%20de%20Villa%20de%20Soto!5e0!3m2!1ses!2sar!4v1796098509144!5m2!1ses!2sar" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>,
   whatsapp: "5493548000000",          // tu número con código de país, sin + ni espacios
   musica: "musica.mp3",               // poné acá tu canción (archivo junto a este HTML)
   cuenta: {                           // datos para el regalo (completá los tuyos)
@@ -214,7 +215,7 @@ const CONFIG = {
     <div><small>El lugar</small><h3 id="l-n"></h3><p id="l-d"></p></div>
     <div><small>El momento</small><h3>Sábado 19 de diciembre de 2026</h3><p>22:00 hs · Recepción</p></div>
   </div>
-  <div class="mapa"><iframe id="map" loading="lazy" title="Mapa del salón"></iframe></div>
+  <div class="mapa"><iframe id="map" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen title="Mapa del salón"></iframe></div>
   <a class="ll" id="como" target="_blank" rel="noopener">Cómo llegar</a>
 </section>
 
@@ -289,7 +290,7 @@ $('next').onclick=()=>car.scrollBy({left:540,behavior:'smooth'});
 // Lugar
 $('l-n').textContent=C.salon;$('l-d').textContent=C.direccion;
 const q=encodeURIComponent(C.mapaBusqueda);
-$('map').src=`https://www.google.com/maps?q=${q}&output=embed`;
+$('map').src=C.mapaEmbed||`https://maps.google.com/maps?q=${q}&hl=es&z=16&output=embed`;
 $('como').href=`https://www.google.com/maps/dir/?api=1&destination=${q}`;
 // Cuenta regresiva
 const meta=new Date(C.fechaISO);
