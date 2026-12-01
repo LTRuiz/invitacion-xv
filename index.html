@@ -151,6 +151,11 @@ footer h2{font-size:2.4rem}
 </head>
 <body>
 
+<script>
+window.addEventListener('error',function(e){var b=document.createElement('div');
+b.style.cssText='position:fixed;left:0;right:0;top:0;z-index:99;background:#b00020;color:#fff;padding:10px 14px;font:14px Arial';
+b.textContent='Error en el archivo: '+e.message+' (línea '+e.lineno+')';document.body.appendChild(b)});
+</script>
 <!-- ============ EDITÁ ACÁ TUS DATOS ============ -->
 <script>
 const CONFIG = {
@@ -160,7 +165,7 @@ const CONFIG = {
   salon: "Salón “En lo de Moni. La terminal.”",
   direccion: "Terminal de ómnibus, José Ignacio Peralta, Maipú - Villa de Soto, Córdoba",
   mapaBusqueda: "Terminal de Ómnibus de Villa de Soto, Córdoba",
-  mapaEmbed: <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3425.0820625357924!2d-64.98646939999999!3d-30.8563774!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x942dc99cfc34b5af%3A0xf3f5ab8d5b5fa0b4!2sTerminal%20de%20%C3%93mnibus%20de%20Villa%20de%20Soto!5e0!3m2!1ses!2sar!4v1796098509144!5m2!1ses!2sar" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>,
+  mapaEmbed: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3425.0820625357924!2d-64.98646939999999!3d-30.8563774!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x942dc99cfc34b5af%3A0xf3f5ab8d5b5fa0b4!2sTerminal%20de%20%C3%93mnibus%20de%20Villa%20de%20Soto!5e0!3m2!1ses!2sar!4v1796098509144!5m2!1ses!2sar",                      // opcional: pegá acá el link "src" que da Google Maps > Compartir > Insertar un mapa
   whatsapp: "5493548000000",          // tu número con código de país, sin + ni espacios
   musica: "musica.mp3",               // poné acá tu canción (archivo junto a este HTML)
   cuenta: {                           // datos para el regalo (completá los tuyos)
@@ -177,7 +182,7 @@ const CONFIG = {
 <div id="cover">
   <div class="eyebrow">Estás invitado</div>
   <h1>MIS XV EMMA</h1>
-  <button id="open" aria-label="Abrir invitación">♫</button>
+  <button id="open" aria-label="Abrir invitación" onclick="document.getElementById('cover').classList.add('off')">♫</button>
   <strong>Abrir invitación</strong>
 </div>
 
