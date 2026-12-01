@@ -235,18 +235,35 @@ const CONFIG = {
   <h2>Elegante Sport</h2>
   <p>Tu mejor versión, una sonrisa y ganas de compartir una noche especial.</p>
   <hr class="sep">
-  <div class="eyebrow" style="margin-top:50px">Lo más importante</div>
+  <!-- <div class="eyebrow" style="margin-top:50px">Lo más importante</div>
   <h2>Tu presencia es el regalo</h2>
   <p class="lead">Gracias por acompañarme en esta nueva etapa. Tu cariño es lo más valioso de esta celebración.</p>
-  <details><summary>Un detalle con cariño</summary><p>Si querés traer un detalle, elegilo con cariño. Lo más importante es que estés.</p></details>
+  <details><summary>Un detalle con cariño</summary><p>Si querés traer un detalle, elegilo con cariño. Lo más importante es que estés.</p></details> -->
 </section>
 
 <section id="regalo">
   <div class="eyebrow">REGALO</div>
   <p class="lead">Nada es más importante que tu presencia, pero si deseas hacerme un presente puedes depositarlo en la siguiente cuenta</p>
-  <svg viewBox="0 0 100 100" aria-hidden="true"><path d="M20 42h60v14H20z"/><path d="M24 56h52v32H24z"/><path d="M50 42v46M38 56v32M62 56v32"/><path d="M50 42C40 42 30 36 33 29s16 3 17 13M50 42c10 0 20-6 17-13s-16 3-17 13"/></svg>
+  
+  <!-- Ícono de regalo -->
+  <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+    <polyline points="20 12 20 22 4 22 4 12"></polyline>
+    <rect x="2" y="7" width="20" height="5"></rect>
+    <line x1="12" y1="22" x2="12" y2="7"></line>
+    <path d="M12 7H7.5a2.5 2.5 0 0 1 0-5C11 2 12 7 12 7z"></path>
+    <path d="M12 7h4.5a2.5 2.5 0 0 0 0-5C13 2 12 7 12 7z"></path>
+  </svg>
+
   <div class="cta">
-    <button type="button" id="ver-cuenta" aria-expanded="false" aria-controls="cuenta-datos"><span class="ic">▤</span>Ver cuenta<span class="chev">⌄</span></button>
+    <button type="button" id="ver-cuenta" aria-expanded="false" aria-controls="cuenta-datos">
+      <span class="ic">▤</span>Ver cuenta
+      <span class="chev">
+        <!-- Ícono de flecha hacia abajo -->
+        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="vertical-align: middle;">
+          <polyline points="6 9 12 15 18 9"></polyline>
+        </svg>
+      </span>
+    </button>
     <div id="cuenta-datos"><dl id="cuenta-dl"></dl></div>
   </div>
 </section>
@@ -264,13 +281,13 @@ const CONFIG = {
       <label>¿Vas a asistir? *</label>
       <div class="radios"><label><input type="radio" name="as" value="Sí, voy a asistir" checked> Sí, voy a asistir</label>
       <label><input type="radio" name="as" value="No podré asistir"> No podré asistir</label></div>
-      <label for="ali">Necesidades alimentarias</label><input type="text" id="ali">
+      <!-- <label for="ali">Necesidades alimentarias</label><input type="text" id="ali"> -->
       <label for="can">Tu canción favorita</label><input type="text" id="can">
       <label for="num">Número de personas a confirmar</label><input type="number" id="num" min="1" max="10">
     </fieldset>
     <button class="btn fill" type="submit">Confirmar asistencia</button>
   </form>
-  <details><summary>Coordiná tu asistencia</summary><p>Se abre WhatsApp con tu confirmación lista para enviar. Indicá cuántas personas te acompañan.</p></details>
+  <details><summary>Coordiná tu asistencia</summary><p>Podés confirmar por el chat que ya compartís con quien te invitó. Indicá cuántas personas los acompañan.</p></details>
 </section>
 
 <footer><h2>Emma</h2><p>19.12.2026 · MOMENTOS PARA GUARDAR SIEMPRE.</p></footer>
